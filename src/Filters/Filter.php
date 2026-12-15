@@ -121,7 +121,7 @@ class Filter implements IFilter
                 }
 
                 // operator LIKE
-                if ($operator == '=' && is_string($value) && preg_match('/\*/', $value)) {
+                if ($operator === '=' && preg_match('/\*/', $value)) {
                     $value = preg_replace('/\*+/', '%', $value);
                     $operator = 'LIKE';
                 }
