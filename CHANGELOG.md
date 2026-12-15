@@ -30,6 +30,7 @@
 - `Expand` serializes objects with the serializer of the result (`Expand::map()` has an optional third argument).
   The JSON output is unchanged.
 - `Cors` reads `CorsHeaderProvider` services from the container.
+- Tested on PHP 8.6, CI runs PHPStan and code coverage on PHP 8.6.
 
 ### Fixed
 
