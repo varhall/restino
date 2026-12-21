@@ -1,6 +1,16 @@
 # Changelog
 
-## 1.3.0 (unreleased)
+## 1.3.2 (unreleased)
+
+### Changed
+
+- **Dropped support for PHP 8.1 and 8.2**, the minimum version is PHP 8.3. The last version supporting PHP 8.1 and 8.2
+  is 1.3.1.
+- Requires `nette/http` `^3.4.3`, which fixes the security issue
+  [GHSA-p2hj-m785-hrx9](https://github.com/nette/http/security/advisories/GHSA-p2hj-m785-hrx9). The fix is not available
+  for PHP 8.1 and 8.2.
+
+## 1.3.0 (2026-11-07)
 
 ### Added
 

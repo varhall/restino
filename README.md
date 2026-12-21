@@ -34,10 +34,11 @@ For details on how to use this package, check out our [documentation](.docs).
 
 ## Versions
 
-| State       | Version       | Branch   | Nette | PHP    |
-|-------------|---------------|----------|-------|--------|
-| dev         | `dev-master`  | `master` | 3.1+  | `^8.1` |
-| stable      | `^1.0`        | `v1.0`   | 3.1+  | `^8.1` |
+| State  | Version         | Branch   | Nette                      | PHP     |
+|--------|-----------------|----------|----------------------------|---------|
+| dev    | `dev-master`    | `master` | 3.1+ (`nette/http` 3.4.3+) | `>=8.3` |
+| stable | `^1.3`        | `master` | 3.1+ (`nette/http` 3.4.3+) | `>=8.3` |
+| legacy | `1.0.0 - 1.3` | -        | 3.1+ (`nette/http` 3.2+)   | `>=8.1` |
 
 ## Development
 
